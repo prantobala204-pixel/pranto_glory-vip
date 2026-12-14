@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<link rel="icon" type="image/png" href="/assets/fire_PRANTO_logo.png">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <title>FIRE PRANTO — Panel</title>
@@ -375,7 +376,7 @@ button:focus-visible{outline:2px solid #fffbf4;outline-offset:3px}
 html,body{background:radial-gradient(ellipse at 12% 0%,rgba(255,30,60,.07),transparent 42%),radial-gradient(ellipse at 92% 15%,rgba(52,211,153,.05),transparent 36%),linear-gradient(160deg,#090a08,#10110e 52%,#0b0c0a)!important;animation:none!important}
 .topbar{background:rgba(12,13,10,.92)!important;border-bottom:1px solid rgba(255,255,255,.08)!important}
 .tb-logo{width:36px!important;height:36px!important;overflow:hidden;border-radius:10px;flex-shrink:0}
-.tb-logo img{width:100%!important;height:100%!important;object-fit:cover!important;display:block!important}
+.tb-logo img{width:100%!important;height:100%!important;object-fit:contain!important;display:block!important}
 .card:not(.guild-card),.guild-card,.buy-banner,.modal,.notice-modal,.tx-row,.squad-bot{background:linear-gradient(160deg,#161713,#11120e)!important;border:1px solid rgba(255,255,255,.08)!important;box-shadow:0 16px 38px rgba(0,0,0,.45)!important}
 @media(min-width:960px){.shell{width:min(100% - 48px,980px)!important;max-width:980px!important}}
 .guild-card{animation:none!important;transition:border-color .2s,box-shadow .2s!important}
@@ -714,7 +715,7 @@ button.dtl-btn.accent{background:rgba(255,30,60,.12)!important;border-color:rgba
 <!-- Topbar -->
 <div class="topbar">
     <div class="tb-left">
-        <div class="tb-logo"><img src="/assets/fire_PRANTO_logo.png" alt="FIRE PRANTO" style="width:100%;height:100%;object-fit:cover;border-radius:10px"></div>
+        <div class="tb-logo"><img src="/assets/fire_PRANTO_logo.png" alt="FIRE PRANTO" style="width:100%;height:100%;object-fit:contain;border-radius:10px"></div>
         <div class="tb-brand">FIRE<span> PRANTO</span></div>
         <div class="tb-pill pro-badge" aria-label="PRO badge"><i class="fa-solid fa-crown pro-mark" aria-hidden="true"></i><span>PRO</span></div>
     </div>
@@ -2197,12 +2198,12 @@ document.addEventListener("click", e => {
 
 // Buy Credits → Telegram
 function openBuyCredits(){
-    window.open("https://t.me/Itz_Jahid_X", "_blank");
+    window.open("https://t.me/Hackerpalu", "_blank");
 }
 
 // Notice system
 function contactTelegram(){
-    window.open("https://t.me/Itz_Jahid_X", "_blank");
+    window.open("https://t.me/Hackerpalu", "_blank");
     closeNotice();
 }
 function closeNotice(){
